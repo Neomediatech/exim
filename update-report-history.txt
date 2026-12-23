@@ -58,3 +58,8 @@ mar 1 dic 2026, 19:25:44, CET --- ghcr.io/neomediatech/exim:rolling done (image 
 mar 1 dic 2026, 19:26:33, CET --- ghcr.io/neomediatech/exim:4.97 done (image build needed: true)
 mar 1 dic 2026, 19:26:36, CET --- ghcr.io/neomediatech/exim:4.95 done (image build needed: true)
 mar 1 dic 2026, 19:34:42, CET --- ghcr.io/neomediatech/exim:4.97-from-source done (image build needed: true)
+mer 23 dic 2026, 13:15:58, CET --- ghcr.io/neomediatech/exim:4.97 done (image build needed: true)
+mer 23 dic 2026, 13:16:37, CET --- ghcr.io/neomediatech/exim:4.95 done (image build needed: true)
+mer 23 dic 2026, 13:18:15, CET --- ghcr.io/neomediatech/exim:4.99 done (image build needed: true)
+mer 23 dic 2026, 13:18:18, CET --- ghcr.io/neomediatech/exim:latest done (image build needed: true)
+mer 23 dic 2026, 13:24:48, CET --- ghcr.io/neomediatech/exim:4.97-from-source done (image build needed: true)
